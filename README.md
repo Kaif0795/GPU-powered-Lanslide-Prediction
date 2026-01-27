@@ -1,4 +1,5 @@
-**Landslide Detection Using GPU Parallel Processing**
+***Landslide Detection Using GPU Parallel Processing***
+
 **Overview**
 This project implements a GPU-accelerated landslide detection system that analyzes high-resolution satellite imagery and Digital Elevation Model (DEM) data to identify landslide-prone areas efficiently. By leveraging GPU parallelism, the system significantly reduces computation time compared to traditional CPU-based approaches.
 
