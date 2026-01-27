@@ -1,17 +1,17 @@
-#**Landslide Detection Using GPU Parallel Processing**
+# **Landslide Detection Using GPU Parallel Processing**
 
-**Overview**
+## **Overview**
 
 This project implements a GPU-accelerated landslide detection system that analyzes high-resolution satellite imagery and Digital Elevation Model (DEM) data to identify landslide-prone areas efficiently. By leveraging GPU parallelism, the system significantly reduces computation time compared to traditional CPU-based approaches.
 
-**Objectives**
+## **Objectives**
 
 Detect landslide-prone regions from satellite and terrain data
 Utilize GPU parallel processing for faster computation
 Enable real-time or near-real-time geospatial analysis
 Improve scalability for large datasets
 
-**System Architecture**
+## **System Architecture**
 
 The system follows a GPU-optimized processing pipeline:
 1- Input Data – Satellite images and DEM files
@@ -21,31 +21,31 @@ The system follows a GPU-optimized processing pipeline:
 5- Classification – CNN-based classification using GPU acceleration
 6- Output – Landslide risk map highlighting vulnerable regions
 
-**Why GPU?**
+## **Why GPU?**
 
 Massive parallel execution of pixel-level operations
 Faster matrix and tensor computations for CNN models
 Efficient handling of large-scale geospatial datasets
 Achieves up to 20× speedup compared to CPU processing
 
-**Parallelism Used**
+## **Parallelism Used**
 
 Data-level parallelism: One GPU thread per pixel
 Task-level parallelism: Overlapping preprocessing and feature extraction
 Model-level parallelism: GPU-accelerated CNN inference
 
-**Tech Stack**
+## **Tech Stack**
 
 Programming Languages: Jupyter, Python, CUDA
 Libraries & Frameworks: TensorFlow / PyTorch, OpenCV, NumPy
 Hardware: NVIDIA CUDA-enabled GPU
 
-**Applications**
+## **Applications**
 
 Disaster management and early warning systems
 Geological and environmental monitoring
 Remote sensing and terrain analysis
 
-**Results**
+## **Results**
 
 The GPU-based approach enables real-time or near-real-time landslide detection and significantly improves processing speed, accuracy, and scalability over conventional methods.
